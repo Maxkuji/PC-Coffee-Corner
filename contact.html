@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Coffee Corner ร้านกาแฟบรรยากาศอบอุ่น เสิร์ฟกาแฟสด ขนมโฮมเมด พร้อมข่าวสารและโปรโมชั่นประจำเดือน" />
+  <title>Coffee Corner | Contact</title>
+  <link rel="icon" type="image/png" href="photo/coffee-cup.png" sizes="32x32" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="photo/coffee-cup.png" alt="Coffee Corner" class="brand-logo" />
+        <span class="brand-name">Coffee Corner</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="เปิด/ปิด เมนู" />
+      <label for="nav-toggle" class="nav-toggle-btn" aria-hidden="true">☰</label>
+      <nav class="site-nav" aria-label="หลัก">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>ติดต่อเรา</h1>
+        <p>ทุก ๆ เสาไฟฟ้าหน้าบ้านคุณ</p>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="container contact-grid">
+        <iframe class="map" title="แผนที่ร้าน Coffee Corner"
+                src="https://www.google.com/maps?q=Bangkok&output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        <form>
+          <div>
+            <label for="name">ชื่อ</label>
+            <input id="name" name="name" type="text" placeholder="ชื่อของคุณ" required />
+          </div>
+          <div>
+            <label for="email">อีเมล</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div>
+            <label for="message">ข้อความ</label>
+            <textarea id="message" name="message" rows="5" placeholder="ฝากข้อความถึงเรา"></textarea>
+          </div>
+          <button type="submit">ส่งข้อความ</button>
+          <p style="margin:0;color:rgba(0,0,0,.6)">หมายเหตุ: ฟอร์มตัวอย่าง ไม่ได้เชื่อมต่อระบบส่งเมล</p>
+        </form>
+      </div>
+
+      <div class="container" style="margin-top:16px">
+        <div class="card">
+          <p><strong>ที่อยู่:</strong> ในใจ</p>
+          <p><strong>โทร:</strong> 087-ped-yed-kai · <strong>อีเมล:</strong> cofeecorner@testja.คอม </p>
+          <p><strong>เวลาเปิด-ปิด:</strong> จันทร์–ศุกร์ 08:00-18:00 · เสาร์–อาทิตย์ 09:00-19:00</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Coffee Corner</p>
+            <p><a href="contact.html">ติดต่อเรา</a>  <a href="tel:000000000">โทร 087-ped-yed-kai</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
